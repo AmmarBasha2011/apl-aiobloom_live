@@ -1,20 +1,20 @@
 {
-  "name": "aiobloom_live",
-  "package": "aiobloom_live",
-  "version": "1.0.0",
-  "title": "مكتبة aiobloom_live — مكتبة aiobloom_live للغة APL للغة APL",
-  "description": "مكتبة aiobloom_live للغة APL. كلمات عربية للغة APL تلف حزمة aiobloom_live.",
-  "entry": "aiobloom_live_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiobloom_live"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiobloom_live"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiobloom_live"
+ "name": "aiobloom_live",
+ "package": "aiobloom_live",
+ "version": "1.0.0",
+ "title": "مكتبة aiobloom_live للغة APL",
+ "description": "مكتبة aiobloom_live للغة APL. كلمات عربية للغة APL تلف حزمة aiobloom_live.",
+ "entry": "aiobloom_live_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiobloom_live"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiobloom_live"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiobloom_live"
 }
