@@ -3,7 +3,7 @@
  "package": "aiobloom_live",
  "version": "1.0.0",
  "title": "مكتبة aiobloom_live للغة APL",
- "description": "مكتبة aiobloom_live للغة APL. كلمات عربية للغة APL تلف حزمة aiobloom_live.",
+ "description": "فلتر Bloom غير متزامن بأسماء عربية: الإضافة والدمج والتحويل إلى بايتات.",
  "entry": "aiobloom_live_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
